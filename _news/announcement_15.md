@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Had a great time at the infamous *Vision Science Society Meeting* in St. Pete Beach, where I presented new work, met lots of friends, and made a few new ones.
+I had a great time at the infamous *Vision Science Society Meeting* in St. Pete Beach, where I presented new work, met lots of friends, and made a few new ones.

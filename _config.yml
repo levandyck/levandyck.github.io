@@ -71,6 +71,7 @@ og_image: # The site-wide (default for all links) Open Graph preview image
 
 github_username: levandyck # your GitHub user name
 gitlab_username: # your GitLab user name
+bluesky_username: levandyck.bsky.social # your Bluesky handle
 x_username: levandyck # your X handle
 linkedin_username: # your LinkedIn user name
 scholar_userid: 5neRr6EAAAAJ # your Google Scholar ID
